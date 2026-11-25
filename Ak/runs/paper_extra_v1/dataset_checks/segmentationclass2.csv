@@ -1,0 +1,4 @@
+folder,masks,masks_in_segmentationclass2,shared_names,pixel_identical
+b150,150,150,150,150
+bb150,150,150,150,150
+bs150,150,150,150,150

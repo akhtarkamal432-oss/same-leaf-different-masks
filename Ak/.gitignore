@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+cache/
+.env
+# Model checkpoints are too large for the repository (see ../CHECKPOINTS.csv).
+*.pt
+*.pth
+# Result folders under runs/ are versioned; new local runs should go to new folders.
+runs/pds/
+runs/reports/

@@ -1,0 +1,94 @@
+{
+  "n": 240,
+  "n_valid": 240,
+  "coverage": 1.0,
+  "mae_pp": 7.171267692257768,
+  "penalized_mae_pp": 7.171267692257768,
+  "rmse_pp": 9.60590310329813,
+  "bias_pp": 2.35244193704699,
+  "r2": 0.6023315463411554,
+  "by_disease": {
+    "cedar_apple_rust": {
+      "n": 80,
+      "n_valid": 80,
+      "coverage": 1.0,
+      "mae_pp": 2.926695919163606,
+      "penalized_mae_pp": 2.926695919163606,
+      "rmse_pp": 3.8786687316052153,
+      "bias_pp": 2.8818624839320144,
+      "r2": -11.811544602983542
+    },
+    "soybean_bacterial_blight": {
+      "n": 80,
+      "n_valid": 80,
+      "coverage": 1.0,
+      "mae_pp": 6.545347508567419,
+      "penalized_mae_pp": 6.545347508567419,
+      "rmse_pp": 8.182209703845706,
+      "bias_pp": -2.048234716395634,
+      "r2": 0.3675369360119958
+    },
+    "wheat_stripe_rust": {
+      "n": 80,
+      "n_valid": 80,
+      "coverage": 1.0,
+      "mae_pp": 12.04175964904228,
+      "penalized_mae_pp": 12.04175964904228,
+      "rmse_pp": 13.958062061855834,
+      "bias_pp": 6.22369804360459,
+      "r2": 0.1956679912322279
+    }
+  },
+  "macro_disease_mae_pp": 7.171267692257769,
+  "by_severity_range": {
+    "0-5": {
+      "n": 85,
+      "n_valid": 85,
+      "coverage": 1.0,
+      "mae_pp": 3.90669205396295,
+      "penalized_mae_pp": 3.90669205396295,
+      "rmse_pp": 6.105036684662571,
+      "bias_pp": 3.864495879627335,
+      "r2": -31.85775434706406
+    },
+    "5-20": {
+      "n": 64,
+      "n_valid": 64,
+      "coverage": 1.0,
+      "mae_pp": 10.040951371322947,
+      "penalized_mae_pp": 10.040951371322947,
+      "rmse_pp": 11.876445972803431,
+      "bias_pp": 9.908041487110985,
+      "r2": -5.731927096939125
+    },
+    "20-50": {
+      "n": 84,
+      "n_valid": 84,
+      "coverage": 1.0,
+      "mae_pp": 6.982449140915807,
+      "penalized_mae_pp": 6.982449140915807,
+      "rmse_pp": 8.42489758613461,
+      "bias_pp": -2.8347849297468075,
+      "r2": -0.5344680520003016
+    },
+    "50-100": {
+      "n": 7,
+      "n_valid": 7,
+      "coverage": 1.0,
+      "mae_pp": 22.841257993345305,
+      "penalized_mae_pp": 22.841257993345305,
+      "rmse_pp": 23.869014906139068,
+      "bias_pp": -22.841257993345305,
+      "r2": -14.390172195898296
+    }
+  },
+  "conditional_cluster_bootstrap_penalized_mae_ci95": [
+    6.360101031722361,
+    8.00167081734776
+  ],
+  "experiment_id": "ac9ad2200e8a652d3a3d63aad31dbeb1223bfbde8b92c73abb0cb2d7537ae959",
+  "checkpoint_sha256": "2274c6fc951ee04ba961c8fac28236813a87c797c31aebcd8a587ffcc9a5bbd0",
+  "manifest_sha256": "837835325d80a53310a1083ddac751782120563d71c0edade1a155676a85c976",
+  "split": "external_pds",
+  "confidence_interval_note": "Resamples source/image groups for fixed predictions; does not include retraining variability."
+}

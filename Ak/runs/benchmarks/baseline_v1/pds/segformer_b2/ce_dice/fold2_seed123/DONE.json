@@ -1,0 +1,7 @@
+{
+  "experiment_id": "4ce42e09a9a8be1282b3349e9176450a124c3b4ef52054014b10ff22be5c925b",
+  "epochs_completed": 95,
+  "elapsed_this_invocation_seconds": 1263.265683755977,
+  "best_validation_score": 0.8061089398630675,
+  "checkpoint": "/home/salim/Ak/runs/benchmarks/baseline_v1/pds/segformer_b2/ce_dice/fold2_seed123/best.pt"
+}

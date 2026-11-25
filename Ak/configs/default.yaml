@@ -1,0 +1,19 @@
+image_size: 640
+epochs: 100
+patience: 20
+batch_size: 4
+accumulation_steps: 2
+workers: 4
+lr: 0.0001
+segformer_lr: 0.00006
+weight_decay: 0.0001
+amp: bf16
+deterministic: true
+pretrained: true
+loss: ce_dice
+class_weights: [1.0, 1.0, 2.0]
+severity_weight: 1.0
+select_metric: penalized_mae_pp
+folds: 5
+# Validation chooses checkpoints. Test is a separate explicit command.
+# BF16 + microbatch 4 is conservative for 32 GB; measure before increasing.

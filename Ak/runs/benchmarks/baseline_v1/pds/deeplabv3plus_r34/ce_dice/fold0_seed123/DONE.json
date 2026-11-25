@@ -1,0 +1,7 @@
+{
+  "experiment_id": "384a6f1375bcfd2cc3820f157378161b2a906d0e23dedc6be48ee269a26fd4a3",
+  "epochs_completed": 60,
+  "elapsed_this_invocation_seconds": 162.67666975501925,
+  "best_validation_score": 0.9711056783998645,
+  "checkpoint": "/home/salim/Ak/runs/benchmarks/baseline_v1/pds/deeplabv3plus_r34/ce_dice/fold0_seed123/best.pt"
+}

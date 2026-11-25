@@ -1,0 +1,9 @@
+{
+  "experiment_id": "38b74d02914d47ffcb8d235f995cc3c2d460a9d5e382927be9fe17bc3061c169",
+  "checkpoint_sha256": "2fa1185073f27ecb36db76f7911aab8d7cb2fb1cb28a33d1784d06ebdfa7f805",
+  "sample_ids": [
+    "rice__rice_bacterial_blight__BACTERIALBLIGHT_044",
+    "rice__rice_bacterial_blight__BACTERIALBLIGHT_106",
+    "rice__rice_blast__IMG_0633"
+  ]
+}

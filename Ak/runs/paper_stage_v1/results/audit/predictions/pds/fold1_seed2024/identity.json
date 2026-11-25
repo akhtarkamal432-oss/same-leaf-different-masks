@@ -1,0 +1,9 @@
+{
+  "experiment_id": "b2a36e868c34424ce38e98edf815a0ad4fdf2e0009c25a6ac753895ab431c9f3",
+  "checkpoint_sha256": "6704aa8f347989a0d4edb5c36cc072e1610da1e8f54c7effff7b82f28520f583",
+  "sample_ids": [
+    "pds__soybean_bacterial_blight__Soybean_0137",
+    "pds__wheat_stripe_rust__Wheat_C230514_0008",
+    "pds__wheat_stripe_rust__Wheat_C230514_0056"
+  ]
+}

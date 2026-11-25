@@ -1,0 +1,7 @@
+dataset,disease,0,1,2,3,4
+pds,cedar_apple_rust,16,15,15,17,17
+pds,soybean_bacterial_blight,16,16,16,15,17
+pds,wheat_stripe_rust,15,16,17,17,15
+rice,rice_bacterial_blight,29,29,29,32,29
+rice,rice_blast,23,22,20,21,22
+rice,rice_brown_spot,29,29,33,30,29

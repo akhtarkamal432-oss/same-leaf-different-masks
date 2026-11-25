@@ -1,0 +1,13 @@
+# Torch and torchvision are installed separately from the CUDA 12.8 wheel index.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.6.1
+Pillow==11.1.0
+PyYAML==6.0.2
+matplotlib==3.10.0
+segmentation-models-pytorch==0.5.0
+timm==1.0.15
+transformers==4.51.3
+safetensors==0.5.3
+tqdm==4.67.1

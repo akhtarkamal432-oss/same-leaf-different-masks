@@ -1,0 +1,7 @@
+{
+  "experiment_id": "32616572628b367f2714a6b4debef8416a0e493bb88d5750cc06ebe847e2d902",
+  "epochs_completed": 53,
+  "elapsed_this_invocation_seconds": 191.27226560702547,
+  "best_validation_score": 2.037515515115558,
+  "checkpoint": "/home/salim/Ak/runs/paper_stage_v1/results/ablation/runs/rice/unet_r34/ce_dice_severity/fold3_seed123/best.pt"
+}

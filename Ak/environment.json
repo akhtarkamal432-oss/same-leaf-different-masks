@@ -1,0 +1,54 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-34-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "segmentation-models-pytorch": "0.5.0",
+    "transformers": "4.51.3",
+    "numpy": "1.26.4",
+    "Pillow": "11.1.0",
+    "scikit-learn": "1.6.1",
+    "timm": "1.0.15"
+  },
+  "torch_cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "code_sha256": "176cc2c87160fd9d203c7e9c405e99797488e764445d801926471c63002a8083",
+  "source_files": {
+    "plot_results.py": "221f5b10566aba62e2f7d002af3cbd6b8ee79d9abb290651c0156f40b482dec5",
+    "summarize.py": "d34062b83cb20b473799df800742807726e5246114c11c50fc26995c5e6539b4",
+    "doctor.py": "257d52146d82683707dca64e56e3e8db8f100a6ac3d9788278d980615be6314e",
+    "benchmark_speed.py": "09cfc22a8586821acdbd1ed57833157ae9edd600cfac5f58842fa2b97cdf1dcf",
+    "predict.py": "020773748f4e889c4b9b17d1105690ffff2634394b04561477cc3993e8d9a9f8",
+    "preview_data.py": "f959ff01f1310b1ef618210c4cf875b514c486120020fb9459cd33025c24476c",
+    "baselines.py": "2c39852060ba783743b8f376034e5efe5003e0e4476e0f6b4150993d89712b10",
+    "evaluate.py": "c09911e02e9c0a95a29fa00014a7df0b9ab32c509d32fdbfcbe14818a3814909",
+    "download_data.py": "8113283b45ebb3154bfa7332238968c960c921f35c85e18a7f7797ff7899495d",
+    "prepare_data.py": "d0142022d45d0c07a29da77d3837d91499dcba8a3cfc540a9dca3d063eaf5ed0",
+    "benchmark.py": "b2f313b31602f87a74154639155dd7c6ec8202f5a6231ea2e6a61e11bcef4bb3",
+    "train.py": "b118965a8f59521e8113cc0c768d574f637251c3c1ccc23c0828bc52af286add",
+    "akseverity/common.py": "2bda9fe2d6efada8178ba9ed92aac3ab0e33f90ca69b267b5fceb7c7eef103a3",
+    "akseverity/losses.py": "4a2ff9cefc4eafc80e6af2bc38d16ae7b62cbf7e4ad9b86dde874d0697c1707b",
+    "akseverity/evaluation.py": "0e29fae4267171e302d5c8609ce7255e4898e3cc00be13a82f8585d42a4507b8",
+    "akseverity/models.py": "f27d850c6a9bbbf115053417ee62aa91b3d885a70f2187cd7fc2fdcd48256fcf",
+    "akseverity/data.py": "a3e8613a3eea3881fc3718945eea5937922f0a928612d59fa6cd8d34896d36f0",
+    "akseverity/__init__.py": "3e861ce6bc6d4d80c516c3537233cb5eb3b444ca8c973ea08fe7c5b6a82f3ac0",
+    "akseverity/metrics.py": "cdf715d65e8253cb02b0a8e84f92e6b393029720c00f96d8bea20d2bc7242da5",
+    "tests/test_correctness.py": "2ad4a27beb50cef9d1df022fbd75d1e5c8b4e1803f3c2d20b131252ec6f68435"
+  },
+  "compute_capability": [
+    12,
+    0
+  ],
+  "compiled_architectures": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "cuda_forward_backward": "passed",
+  "vram_gib": 31.3564453125
+}

@@ -1,0 +1,7 @@
+{
+  "new_training_runs": 30,
+  "reused_baseline_runs": 30,
+  "selection": "Validation penalized MAE only; test evaluated after each fit.",
+  "ci": "Conditional paired group bootstrap; not a formal full-retraining significance test.",
+  "claim": "The loss was specified in the original project; effectiveness and novelty are hypotheses, not assumptions."
+}

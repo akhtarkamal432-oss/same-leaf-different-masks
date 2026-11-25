@@ -1,0 +1,8 @@
+{
+  "experiment_id": "65e2baaed865ce16b9c79b59ff1e58ea703f36469f0f198a08cf6ff30a69fac2",
+  "checkpoint_sha256": "47387f31a879ffe8dc25b786f665d187b92dafbb39a10c410078c5f826891a7b",
+  "sample_ids": [
+    "pds__wheat_stripe_rust__Wheat_C230514_0058",
+    "pds__wheat_stripe_rust__Wheat_C230514_0067"
+  ]
+}

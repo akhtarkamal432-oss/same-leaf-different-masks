@@ -1,0 +1,7 @@
+{
+  "n_evaluations": 150,
+  "n_prediction_rows": 48450,
+  "aggregation": "Compute each fitted source model on the full target set, then mean/sample SD across 15 fits. Never pool repeated target images as independent samples.",
+  "ci": "Exploratory paired group bootstrap of image errors averaged across 15 fits; excludes retraining and model-selection uncertainty.",
+  "scope": "Cross-crop/disease/dataset transfer, not a pure acquisition-domain shift. No target fine-tuning, calibration or checkpoint selection."
+}

@@ -1,0 +1,19 @@
+figure,sample_id,rule,checkpoint,annotated,predicted
+indomain,pds__soybean_bacterial_blight__Soybean_0106,median seed-averaged error of disease,pds/segformer_b2/fold0_seed42,18.76964282949637,16.290006531678642
+indomain,pds__wheat_stripe_rust__Wheat_C230514_0023,median seed-averaged error of disease,pds/segformer_b2/fold0_seed42,11.286175617582327,9.744271525768358
+indomain,pds__cedar_apple_rust__Apple_0082,median seed-averaged error of disease,pds/segformer_b2/fold0_seed42,1.56676105586396,1.733410306271269
+indomain,rice__rice_bacterial_blight__blight_43,median seed-averaged error of disease,rice/segformer_b2/fold4_seed42,37.70981632832411,40.7048069598685
+indomain,rice__rice_blast__IMG_0551,median seed-averaged error of disease,rice/segformer_b2/fold2_seed42,25.74676772180116,27.838483531116594
+indomain,rice__rice_brown_spot__IMG_5511,median seed-averaged error of disease,rice/segformer_b2/fold1_seed42,0.5502964394510138,1.3508567626018966
+worst,pds__soybean_bacterial_blight__Soybean_0018,largest seed-averaged error of disease,pds/segformer_b2/fold2_seed42,40.44174631878068,45.6222092797515
+worst,pds__wheat_stripe_rust__Wheat_C230514_0056,largest seed-averaged error of disease,pds/segformer_b2/fold1_seed42,29.3155541231922,19.568228105906314
+worst,pds__cedar_apple_rust__Apple_0118,largest seed-averaged error of disease,pds/segformer_b2/fold3_seed42,2.724037072276844,1.4496044151806766
+worst,rice__rice_bacterial_blight__BACTERIALBLIGHT_044,largest seed-averaged error of disease,rice/segformer_b2/fold0_seed42,45.24954402255016,69.93039443155452
+worst,rice__rice_blast__IMG_0633,largest seed-averaged error of disease,rice/segformer_b2/fold0_seed42,14.689152111356488,33.321663632544464
+worst,rice__rice_brown_spot__brownspot_orig_012,largest seed-averaged error of disease,rice/segformer_b2/fold3_seed42,0.49151196642595185,10.1561772285528
+repeat,rice__rice_blast__IMG_0678 | rice__rice_blast__blast_57,largest disagreement,rice/segformer_b2/fold0_seed42,36.45 / 22.69,28.736620048441285
+repeat,rice__rice_blast__IMG_0711 | rice__rice_blast__blast_73,median disagreement,rice/segformer_b2/fold0_seed42,22.55 / 21.36,22.126077286627744
+transfer,rice__rice_bacterial_blight__BACTERIALBLIGHT_056,median U-Net transfer error in D1 (field),pds/unet_r34/fold0_seed42,25.638923055897227,0.0
+transfer,rice__rice_bacterial_blight__BACTERIALBLIGHT_056,median U-Net transfer error in D1 (field),pds/segformer_b2/fold0_seed42,25.638923055897227,0.7089709392110066
+transfer,rice__rice_bacterial_blight__blight_32,median U-Net transfer error in D3 (white bg.),pds/unet_r34/fold0_seed42,44.567271352985635,24.605702742599643
+transfer,rice__rice_bacterial_blight__blight_32,median U-Net transfer error in D3 (white bg.),pds/segformer_b2/fold0_seed42,44.567271352985635,65.63506842836452

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets: download with Ak/download_data.py; the rice images must not be redistributed
+data/
+Ak/data/
+
+# Model checkpoints (listed in CHECKPOINTS.csv, kept on the GPU server)
+*.pt
+*.pth
+*.ckpt
+
+# Manuscript drafts and figures that show dataset images stay out of the repository
+manuscript/
+*.docx
+Ak/runs/paper_stage_v1/results/audit/panels/
+Ak/runs/paper_extra_v1/figures/fig_qual_*.pdf
+
+# Local and editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

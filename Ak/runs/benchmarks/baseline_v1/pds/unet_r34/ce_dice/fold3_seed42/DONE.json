@@ -1,0 +1,7 @@
+{
+  "experiment_id": "c59ddcfe33bed658bb8c34a5772784b74d5b322ecfba4cd15c4d8189529a42aa",
+  "epochs_completed": 97,
+  "elapsed_this_invocation_seconds": 233.79069766803877,
+  "best_validation_score": 1.2257560977050763,
+  "checkpoint": "/home/salim/Ak/runs/benchmarks/baseline_v1/pds/unet_r34/ce_dice/fold3_seed42/best.pt"
+}

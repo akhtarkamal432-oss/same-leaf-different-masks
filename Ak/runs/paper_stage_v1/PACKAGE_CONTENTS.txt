@@ -1,0 +1,17 @@
+LITERATURE_COMPARISON.md
+METRIC_PROTOCOL.md
+README.md
+SOURCE_ARCHIVE_SHA256.txt
+VALIDATION.md
+code/ablation.py
+code/audit_errors.py
+code/bootstrap.py
+code/efficiency.py
+code/paper_report.py
+code/preflight.py
+code/run_next.py
+code/stage_common.py
+code/test_stage.py
+code/transfer.py
+literature_context.csv
+requirements-extra.txt

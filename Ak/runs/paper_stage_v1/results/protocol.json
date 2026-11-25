@@ -1,0 +1,18 @@
+{
+  "baseline": "/home/salim/Ak/runs/benchmarks/baseline_v1",
+  "manifest_sha256": "837835325d80a53310a1083ddac751782120563d71c0edade1a155676a85c976",
+  "extension_sha256": "8912000637d99db407f2da1cb8548390feeacc62ad224e87e57be6ceaa93ec76",
+  "top_errors": 12,
+  "count_sizes": [
+    640,
+    512
+  ],
+  "precisions": [
+    "fp32",
+    "bf16"
+  ],
+  "throughput_batch": 4,
+  "warmup": 30,
+  "repeats": 100,
+  "trials": 3
+}

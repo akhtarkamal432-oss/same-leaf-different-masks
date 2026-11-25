@@ -1,0 +1,3 @@
+# Store every file byte-for-byte: the runs record SHA-256 hashes of the code and the manifest,
+# so line-ending conversion on checkout would break their integrity checks.
+* -text

@@ -1,0 +1,6 @@
+{
+  "n_unique_cases": 24,
+  "n_predictions": 72,
+  "max_abs_recomputed_difference_pp": 0.020135673995518744,
+  "note": "Hard-case selection is descriptive, not an unbiased estimate of visual quality. Dataset unchanged."
+}

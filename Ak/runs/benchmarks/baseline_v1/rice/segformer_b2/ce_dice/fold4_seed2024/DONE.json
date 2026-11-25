@@ -1,0 +1,7 @@
+{
+  "experiment_id": "397fe1bd68e9b035b173c17d223bb6622bd1e36f41b9b2593a68d7180691e540",
+  "epochs_completed": 46,
+  "elapsed_this_invocation_seconds": 1030.293026313011,
+  "best_validation_score": 2.143269036530316,
+  "checkpoint": "/home/salim/Ak/runs/benchmarks/baseline_v1/rice/segformer_b2/ce_dice/fold4_seed2024/best.pt"
+}

@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrl}
+\toprule
+model & precision & input\_size & n\_unique\_images & median\_ms & p95\_ms & scope \\
+\midrule
+unet\_r34 & fp32 & 640 & 24 & 12.2260 & 13.4574 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+unet\_r34 & bf16 & 640 & 24 & 7.0673 & 8.5328 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+deeplabv3plus\_r34 & fp32 & 640 & 24 & 11.5895 & 12.8913 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+deeplabv3plus\_r34 & bf16 & 640 & 24 & 6.7955 & 8.2052 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+linknet\_r18 & fp32 & 640 & 24 & 11.7327 & 13.0891 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+linknet\_r18 & bf16 & 640 & 24 & 5.4560 & 6.9099 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+segformer\_b2 & fp32 & 640 & 24 & 24.5523 & 25.9145 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+segformer\_b2 & bf16 & 640 & 24 & 21.3424 & 22.7605 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+regressor\_r34 & fp32 & 640 & 24 & 8.8217 & 10.1647 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+regressor\_r34 & bf16 & 640 & 24 & 5.0305 & 6.3985 & Decoded RGB PIL image -> letterbox/normalization -> CPU-to-GPU transfer -> forward -> native logits restoration -> argmax -> CPU severity scalar. Batch 1. Excludes disk decode, model loading, GT access, overlay rendering and file output. \\
+\bottomrule
+\end{tabular}

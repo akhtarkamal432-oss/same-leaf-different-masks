@@ -1,0 +1,119 @@
+{
+  "n": 49,
+  "n_valid": 49,
+  "coverage": 1.0,
+  "mae_pp": 1.335989210423543,
+  "penalized_mae_pp": 1.335989210423543,
+  "rmse_pp": 1.9972184752005488,
+  "bias_pp": -0.42732355342385925,
+  "r2": 0.9844114786789296,
+  "miou": 0.8823339291487033,
+  "lesion_iou": 0.7476506697191493,
+  "lesion_dice": 0.8556065381639434,
+  "healthy_iou": 0.9113770756102865,
+  "background_iou": 0.9879740421166745,
+  "whole_leaf_iou": 0.9566803248061387,
+  "macro_image_lesion_iou": 0.7346630625179487,
+  "by_disease": {
+    "cedar_apple_rust": {
+      "n": 17,
+      "n_valid": 17,
+      "coverage": 1.0,
+      "mae_pp": 0.2788751624963445,
+      "penalized_mae_pp": 0.2788751624963445,
+      "rmse_pp": 0.3570893499879976,
+      "bias_pp": 0.08633748468965702,
+      "r2": 0.9292029237983196,
+      "miou": 0.9061914690469073,
+      "lesion_iou": 0.7630210334844875,
+      "lesion_dice": 0.8655835852127413,
+      "healthy_iou": 0.9650424239251545,
+      "background_iou": 0.9905109497310801,
+      "whole_leaf_iou": 0.9705971042407865
+    },
+    "soybean_bacterial_blight": {
+      "n": 15,
+      "n_valid": 15,
+      "coverage": 1.0,
+      "mae_pp": 1.4307277709213666,
+      "penalized_mae_pp": 1.4307277709213666,
+      "rmse_pp": 1.5699050449923324,
+      "bias_pp": -1.1430749227312298,
+      "r2": 0.9511362154073952,
+      "miou": 0.8627515531895081,
+      "lesion_iou": 0.7340290871576026,
+      "lesion_dice": 0.8466168100568755,
+      "healthy_iou": 0.8748716649513103,
+      "background_iou": 0.9793539074596115,
+      "whole_leaf_iou": 0.9568361238916633
+    },
+    "wheat_stripe_rust": {
+      "n": 17,
+      "n_valid": 17,
+      "coverage": 1.0,
+      "mae_pp": 2.309510410852661,
+      "penalized_mae_pp": 2.309510410852661,
+      "rmse_pp": 3.032359349593876,
+      "bias_pp": -0.3094392656779309,
+      "r2": 0.967229165382587,
+      "miou": 0.8743438283518884,
+      "lesion_iou": 0.7837815947069215,
+      "lesion_dice": 0.8787865028237364,
+      "healthy_iou": 0.8476674959319064,
+      "background_iou": 0.9915823944168373,
+      "whole_leaf_iou": 0.9209465853705494
+    }
+  },
+  "macro_disease_mae_pp": 1.3397044480901241,
+  "by_severity_range": {
+    "0-5": {
+      "n": 17,
+      "n_valid": 17,
+      "coverage": 1.0,
+      "mae_pp": 0.3368444068277181,
+      "penalized_mae_pp": 0.3368444068277181,
+      "rmse_pp": 0.4606278034608424,
+      "bias_pp": 0.0004246158482454256,
+      "r2": 0.8390940740573534
+    },
+    "5-20": {
+      "n": 11,
+      "n_valid": 11,
+      "coverage": 1.0,
+      "mae_pp": 1.3466318595280917,
+      "penalized_mae_pp": 1.3466318595280917,
+      "rmse_pp": 2.0916062796620034,
+      "bias_pp": -0.9566283884176443,
+      "r2": 0.833769282149801
+    },
+    "20-50": {
+      "n": 19,
+      "n_valid": 19,
+      "coverage": 1.0,
+      "mae_pp": 1.9596013231953457,
+      "penalized_mae_pp": 1.9596013231953457,
+      "rmse_pp": 2.450169479641674,
+      "bias_pp": -0.5274727108054108,
+      "r2": 0.8277438061360473
+    },
+    "50-100": {
+      "n": 2,
+      "n_valid": 2,
+      "coverage": 1.0,
+      "mae_pp": 3.8458703995809067,
+      "penalized_mae_pp": 3.8458703995809067,
+      "rmse_pp": 3.8510979265176983,
+      "bias_pp": -0.20058940464619113,
+      "r2": -0.9193744569191782
+    }
+  },
+  "conditional_cluster_bootstrap_penalized_mae_ci95": [
+    0.9571531966117967,
+    1.7523904714939464
+  ],
+  "experiment_id": "bce86739668b44ea2e9f7ed85c1c644257e31391d97d7db14377b93b7798ac72",
+  "checkpoint_sha256": "1ae6e24015830e9b9bc11b86ee78b1ac0e4c381add0201be2b7fd16cee24c855",
+  "manifest_sha256": "837835325d80a53310a1083ddac751782120563d71c0edade1a155676a85c976",
+  "split": "test",
+  "confidence_interval_note": "Resamples source/image groups for fixed predictions; does not include retraining variability."
+}

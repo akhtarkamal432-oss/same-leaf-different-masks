@@ -1,0 +1,31 @@
+{
+  "model": "unet_r34",
+  "checkpoint_sha256": "d6258f823538c780ac478515f1cdf1f7f8b49e722b200bde84b2b9c057cdc3ff",
+  "manifest_sha256": "837835325d80a53310a1083ddac751782120563d71c0edade1a155676a85c976",
+  "input_size": 640,
+  "count_sizes": [
+    640,
+    512
+  ],
+  "precisions": [
+    "fp32",
+    "bf16"
+  ],
+  "batches": [
+    1,
+    4
+  ],
+  "warmup": 30,
+  "repeats": 100,
+  "trials": 3,
+  "extension_sha256": "8912000637d99db407f2da1cb8548390feeacc62ad224e87e57be6ceaa93ec76",
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "gpu_capability": [
+    12,
+    0
+  ],
+  "gpu_total_memory": 33668726784,
+  "torch_version": "2.9.1+cu128",
+  "cuda_version": "12.8",
+  "cudnn_version": 91002
+}

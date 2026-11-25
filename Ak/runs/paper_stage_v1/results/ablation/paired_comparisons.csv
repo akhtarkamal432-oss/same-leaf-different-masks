@@ -1,0 +1,3 @@
+dataset,comparison,difference_pp,conditional_ci_low,conditional_ci_high,n_unique_images,n_groups
+pds,CE+Dice+severity minus CE+Dice,0.018208116506493007,-0.0621025429362979,0.09912866970343506,240,240
+rice,CE+Dice+severity minus CE+Dice,-0.3043905281083206,-0.47682872335021115,-0.14147110947504668,406,401

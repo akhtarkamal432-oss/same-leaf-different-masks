@@ -1,0 +1,4 @@
+paper,model,parameters_m,reported_flops_g,reported_miou_percent,training_input,flop_scope,fma_convention,status,doi
+Li et al. 2022,RSegformer,14.36,26.13,85.38,512x512,not verified,not verified,"published context, not reproduced",10.3390/plants11223174
+Li et al. 2022,SegFormer-B2 (paper implementation),27.48,62.45,84.93,512x512,not verified,not verified,"published context, not reproduced",10.3390/plants11223174
+Frontiers in Plant Science 2025,MMPC-DeepLabv3+,3.556,9.695,81.23,512x512,not verified,not verified,"published context, not reproduced",10.3389/fpls.2025.1635302
