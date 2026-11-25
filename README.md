@@ -8,9 +8,10 @@ The manuscript is in preparation; citation details will be added after publicati
 The study re-evaluates four segmentation networks (U-Net-R34, DeepLabV3+-R34, LinkNet-R18,
 SegFormer-B2) and a direct severity regressor (ResNet-34) on two public three-class datasets,
 PDS (240 images) and rice (406 images after excluding 44 records with contradictory masks), with
-grouped five-fold cross-validation and three seeds. On top of the 150-run benchmark it adds a
-label audit, a repeatability analysis on 22 rice images that the source data annotate twice, an
-error decomposition, cross-dataset transfer, a severity-loss ablation and timing measurements.
+grouped five-fold cross-validation and three seeds. On top of the 150-run benchmark it adds an
+annotation audit, a repeatability analysis on 22 rice images that the source data annotate
+twice, an error decomposition, cross-dataset transfer, a severity-consistency loss experiment
+and timing measurements.
 
 All experiments are finished. This repository contains the code and every result table and
 per-image prediction behind the paper, so each reported number can be checked without retraining.
@@ -22,7 +23,7 @@ per-image prediction behind the paper, so each reported number can be checked wi
 | `Ak/` | Main project: data preparation, training, evaluation, transfer evaluation. Its own `README.md` explains every script |
 | `Ak/splits/v1/` | The manifest and split files used by every run |
 | `Ak/runs/benchmarks/baseline_v1/` | The 150 baseline runs: configs, training histories, partitions, per-image test predictions |
-| `Ak/runs/paper_stage_v1/` | Hard-case audit, transfer, severity-loss ablation, timing and complexity, with `paper_stage.log` |
+| `Ak/runs/paper_stage_v1/` | Hard-case audit, transfer, severity-consistency loss runs, timing and complexity, with `paper_stage.log` |
 | `Ak/runs/paper_stage_v1/code/` | The scripts that produced `Ak/runs/paper_stage_v1/`, kept where they ran |
 | `Ak/runs/paper_extra_v1/` | Agreement tables (`analysis_v3/`), repeatability (`noise_floor/`), dataset checks (`dataset_checks/`), result figures (`figures/`) |
 | `Ak_extra/` | The five scripts that produced `Ak/runs/paper_extra_v1/` |
@@ -99,6 +100,7 @@ default to the original server path; pass `--ak-root` if `Ak/` lives elsewhere.
 | V-F and Fig. 7 | `extra/analysis_v3/rice_by_source.csv`, `extra/figures/fig_bb_by_collection.pdf` |
 | Table VI and V-G | `extra/analysis_v3/transfer_by_source.csv`; all-rice column `stage/paper/transfer.csv`; constant row `extra/dataset_checks/transfer_constants.csv` |
 | Fig. 8 (full-cohort penalized MAE) | `extra/figures/fig_transfer_penalized.pdf` |
+| Fig. 9 (qualitative, not in repository) | images listed in `extra/figures/selection.csv` |
 | V-H, severity-consistency loss | `stage/paper/ablation.csv`, `stage/ablation/paired_comparisons.csv` |
 | V-I and Fig. 10, accuracy against latency | `stage/paper/gpu_timing.csv`, `stage/paper/pipeline_timing.csv`, `extra/figures/fig_accuracy_latency.pdf` |
 | Fig. 12, Appendix C (conditional MAE) | `extra/figures/fig_transfer.pdf` |
@@ -113,7 +115,7 @@ default to the original server path; pass `--ak-root` if `Ak/` lives elsewhere.
   on the same white sheet, so no prediction was excluded.
 - **Rice source collections** (D1 field 300 px, D2 `DSC_` images, D3 other white-background
   images) are inferred from image size and file name; the release does not record them.
-- **Severity-loss ablation.** Only the `ce_dice_severity` variant of U-Net-R34 was trained
+- **Severity-consistency loss.** Only the `ce_dice_severity` variant of U-Net-R34 was trained
   (30 runs); it is compared with the `ce_dice` runs of `baseline_v1`.
 
 ## Known limitations
