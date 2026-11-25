@@ -1,8 +1,9 @@
 AK severity project: source bundle
 SHA-256 fingerprints (excluding this file). Updated 20 November 2026: the .md files were revised;
-every .py file is unchanged since the 4 October 2026 bundle.
+every .py file is unchanged since the 4 October 2026 bundle. .gitignore was updated on 25 November
+2026 so that the result folders under runs/ are versioned in the repository.
 
-e4d687794f4459e853afb8ea4d90dc5149da30229f21cc31ba2dc43708c4196c  .gitignore
+8c74e0508a2f7cda3b81de8c7e8773ed53613fa4a7e087ac0344f50edfb3da53  .gitignore
 1b080fc10c60056cee885fdf35756a2b005166735d63054ed9973b7c2d0fd41e  CONSTANT_BASELINES.md
 364382ad45e4c2ea5bbcec7aa4573f805d2b18cfe670ce32471445e66551863f  DATASET_VALIDATION.md
 a04a8eb675696993e7cbf782ba703b248c316cf5e2b248adf91612f9545b1594  LITERATURE_AND_BENCHMARK.md
