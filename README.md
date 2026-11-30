@@ -136,4 +136,5 @@ default to the original server path; pass `--ak-root` if `Ak/` lives elsewhere.
 
 ## License
 
-No license has been chosen yet; until one is added, all rights are reserved by the authors.
+The code and results in this repository are released under the MIT License (see `LICENSE`).
+The PDS and rice datasets are not included and remain under their original terms; see the dataset section above.
