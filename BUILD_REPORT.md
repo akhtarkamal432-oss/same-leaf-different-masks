@@ -1,5 +1,9 @@
 # Build report
 
+Written when the project archive was built on the GPU server. The repository holds the same
+code and results without the manuscript, the figures that show dataset images and the archive's
+CHECKSUMS.txt.
+
 Built 2026-11-24 19:02 on codesign-gpu-01 from /home/salim/Ak and /home/salim/Ak_extra with ak_severity_handover.
 
 - Code hash of /home/salim/Ak: `176cc2c87160fd9d203c7e9c405e99797488e764445d801926471c63002a8083` (20 .py files); expected `176cc2c87160fd9d203c7e9c405e99797488e764445d801926471c63002a8083`.
