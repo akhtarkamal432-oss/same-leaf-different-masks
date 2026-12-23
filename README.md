@@ -1,9 +1,9 @@
 # Same Leaf, Different Masks: Auditing Leaf Disease Severity Benchmarks
 
 Code and results for the paper *"Same Leaf, Different Masks: Auditing Leaf Disease Severity
-Benchmarks"* by Akhtar Kamal, Salim Baloch, Mwanaharusi Mohd Juma and Selmane Amraoui
+Benchmarks"* by Akhtar Kamal, Jinzhi Zhou, Salim Baloch, Mwanaharusi Mohd Juma and Selmane Amraoui
 (Southwest University of Science and Technology, China, and Constructor University, Germany).
-The manuscript is in preparation; citation details will be added after publication.
+The manuscript was submitted on 30 November 2026; citation details will be added after publication.
 
 The study re-evaluates four segmentation networks (U-Net-R34, DeepLabV3+-R34, LinkNet-R18,
 SegFormer-B2) and a direct severity regressor (ResNet-34) on two public three-class datasets,
